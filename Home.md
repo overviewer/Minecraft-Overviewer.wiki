@@ -27,6 +27,10 @@ See http://docs.overviewer.org/en/latest/faq/
 
 News
 ====
+* Aug 24, 2014.
+
+  I forgot we had a news section on the wiki!  Hi there!  We'll have Overviewer updated for the Minecraft 1.8 soon!
+
 * Feb 17 2012
 
   From now on, news will be posted to http://overviewer.org/blog/
