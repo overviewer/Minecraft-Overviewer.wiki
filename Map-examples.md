@@ -48,3 +48,5 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://ren.mcmaps.cc/221/#/1352/64/-1171/-7/0/0]] Medieval Fantasy map by dancsa222
 
 * [[Kingdom Plantar|http://antivapor.net/kingdomplantar]]: Small private survival server, ~5 people.
+
+* [[moonlight|http://mnl-shadow.net/minecraft/map]]: Private survival server.
