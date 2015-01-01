@@ -7,6 +7,8 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 [[http://overviewer.org/wow/]] : This was the World Of Warcraft project lead by RamsesA and the Cursecraft team. We host the wow map with a slightly customized version of Overviewer, but its roughly 26gigs in size and we had to make some changes to support the massive height variations in this map.
 
 ## User-contributed Maps (add your link here!)
+* [[http://postimg.org/image/4ppwp0gj5/]] : A preview of a work-in-progress update to Overviewer to add support for HD texture rendering. This was rendered at 256x256 pixels per block vs the default 24x24. This small map (crop: (-50, 240, 75, 365)) took 11.8 GB of RAM and 10+ minutes to render on a Core i7 system and consumes 6.3 GB of disk space for storing the images. I recommend you don't go higher than 128 pixels for the texture size as there is really no need to zoom in quite this far. This is rendered using the Enhanced Photo Realism 256x256 HD resource pack.
+
 * [[http://www.ethancentaurai.com/minecraft/overview/]] : A small-ish multiplayer server frequented by a husband-and-wife team and their friends. Lots of custom POI icons, most of which can be toggled on or off. Updated every week or so.
 
 * [[http://minecraft.ttys0.net/map]] : A small private vanilla server. Map is autoupdated every few hours. Shows player markers and signs. (https://github.com/overviewer/Minecraft-Overviewer-Addons/tree/master/PlayerMarkers). Rendered on-demand.
