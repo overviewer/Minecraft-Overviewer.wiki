@@ -53,4 +53,4 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 * [[moonlight|http://mnl-shadow.net/minecraft/map]]: Private survival server.
 
-* [[UnionCraft|https://xarnze.com/minecraft/map]]: Small Private survival server, 3-6 people updated every weekday. Map Size 1.2GB, full render ~20 minutes, Update ~5 minutes. Lots of Markers including animals and signs
+* [[UnionCraft|https://xarnze.com/minecraft/map]]: Small Private survival server, 3-6 people updated every weekday. Includes Cave Render. Map Size 1.2GB, full render ~20 minutes, Update ~5 minutes. Lots of Markers including animals and signs
