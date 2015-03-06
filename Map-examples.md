@@ -54,3 +54,5 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[moonlight|https://mc.mnl-shadow.net/map]]: Private survival server.
 
 * [[UnionCraft|https://xarnze.com/minecraft/map]]: Small Private survival server, 3-6 people updated every weekday. Includes Cave Render. Map Size 1.2GB, full render ~20 minutes, Update ~5 minutes. Lots of Markers including animals and signs
+
+* [[MineCraft Muffin|https://www.minecraftmuffin.com/map]]: Medium sized Feed the Beast Public Server, Approx 140 players total at this time. Running on 2x Intel 2.90GHz quad-core Xeons, 32GB RAM. Collective World size 5.4GB, Rendered map size 34.2GB. Full Render ~6 Hours, Update 15 Minutes (Scheduled task that runs every 3 hours). Just started adding markers and have got Player Markers to work correctly. Custom script to add last rendered time and next run time to Overviewer map.
