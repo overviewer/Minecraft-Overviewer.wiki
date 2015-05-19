@@ -59,4 +59,4 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 * [[BananaWorld|http://goo.gl/FPPZm2]] 23/03/2015 Private survival server.
 
-*[[Weenmebrown|http://minecraft.weenmebrown.com]] Just a private server, me and some friends. Updates about every hour. Running Overviewer from Windows7. Whole thing takes just under 2 hours per render, about 7 hours total. That is over the network though. The entire render is 24.22GB.
+* [[Weenmebrown|http://minecraft.weenmebrown.com]] Just a private server, me and some friends. Updates about every hour. Running Overviewer from Windows7. Whole thing takes just under 2 hours per render, about 7 hours total. That is over the network though. The entire render is 24.22GB.
