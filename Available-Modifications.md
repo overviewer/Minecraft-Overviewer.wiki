@@ -14,6 +14,8 @@ Listed below are modifications that advanced users may chose to impliment into t
 If the [[Millénaire|http://www.millenaire.org/]] mod is installed, it will also generate a marker for each village and lone building, with a flag colour showing their respective culture, a label giving their name, and a popup with detailed information (in English or French) about the village culture, type, population, the number of buildings, the village relationship with other villages, the players reputation.
 One example [[here|http://minecraft4.tournier.org/carte/]]. Made for Overviewer 0.11
 
+**Lord of the Rings Support In Overviewer** [[http://minecraft.tournier.org/]] - A tool that can generate a new Minecraft Overviewer textures jar including [[Lord of the Rings mod|http://lotrminecraftmod.wikia.com/wiki/The_Lord_of_the_Rings_Minecraft_Mod_Wiki]] textures, and modify installed Overviewer software taking into account local block IDs, so that the Minecraft Overviewer can support the [[Lord of the Rings mod|http://lotrminecraftmod.wikia.com/wiki/The_Lord_of_the_Rings_Minecraft_Mod_Wiki]] blocks rendering.  One example [[here|http://map.harda.tournier.org/]]. Made for Overviewer 0.11
+
 ## Old, Incompatable, Or Unconfirmed Modifications 
 (may not work with Overviewer 0.9+)
 
