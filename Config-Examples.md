@@ -12,3 +12,8 @@ Feel free to edit this page and put a link to your publicly available Minecraft-
 - Change icons based on a case-insensitive string search of a sign's message.
 
     https://github.com/digitalvapor/minecraft/blob/master/overviewer_config.py 
+
+- Minecraft Overviewer Hash Tag Marker
+This method will look for "#tags" in your in-game signs. For example: "Here is my chest full of #gold." This will populate your Minecraft overviewer.py map with a gold.png.
+
+    https://gist.github.com/davidjmerritt/e6e578d44d73e4e77f33
