@@ -15,6 +15,6 @@ Feel free to edit this page and put a link to your publicly available Minecraft-
 
 - Minecraft Overviewer Hash Tag Marker
 
-This method will look for "#tags" in your in-game signs. For example: "Here is my chest full of #gold." This will populate your Minecraft overviewer.py map with a gold.png.
+> This method will look for "#tags" in your in-game signs. For example: "Here is my chest full of #gold." This will populate your Minecraft overviewer.py map with a gold.png.
 
-    [https://gist.github.com/davidjmerritt/e6e578d44d73e4e77f33](https://gist.github.com/davidjmerritt/e6e578d44d73e4e77f33)
+https://gist.github.com/davidjmerritt/e6e578d44d73e4e77f33
