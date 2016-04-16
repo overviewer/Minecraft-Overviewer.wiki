@@ -13,7 +13,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 * [[http://www.ethancentaurai.com/minecraft/overview/]] : A small-ish multiplayer server frequented by a husband-and-wife team and their friends. Lots of custom POI icons, most of which can be toggled on or off. Updated every week or so.
 
-* [[http://minecraft.ttys0.net/map]] : A small private vanilla server. Map is autoupdated every few hours. Shows player markers and signs. (https://github.com/overviewer/Minecraft-Overviewer-Addons/tree/master/PlayerMarkers). Rendered on-demand.
+* [[https://ttys0.net/minecraft-map]] : A semi-private Spigot server. Map is rendered once an hour, and served directly out of GitHub via gh-pages branch.  
 
 * [[http://www.MineZMap.com/|http://minezmap.com/]] : A highly customized Overviewer-rendered map of the popular MineZ server.  Searchable location markers, loot chest locations, MineZ wiki integration, Rei's minimap waypoint list exporter, and more!
 
