@@ -25,12 +25,13 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 * [[Kingdom Plantar|http://antivapor.net/kingdomplantar]]: Small private survival server, ~5 people.
 
+* [[http://www.saturnvalley.org/minemap]] : Growing world with ~5 players. Tourist attractions include the airship, the lighthouse, and several active water features.
+
 * [[Weenmebrown|http://server.weenmebrown.com]] Just a private server, me and some friends. Updates every hour. Running Overviewer from Ubuntu Server 16.04 and hosting the same server with Apache. Whole thing takes about 90 minutes total initial render. Updates run about 10 minutes. Running it with Xeon processors has paid off!
 
 
 ## Not Available
 
-* [[http://www.saturnvalley.org/minemap]] : Growing world with ~5 players. Tourist attractions include the airship, the lighthouse, and several active water features.
 
 * [[http://sparkserver.no-ip.org:3333/index.html]] : Private survival and creative server for friends and family. Two survival worlds and one creative with different sizes and direction rendered with smooth day. Updates every 12 hours.
 
