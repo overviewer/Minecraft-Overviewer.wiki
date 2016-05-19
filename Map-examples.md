@@ -29,6 +29,8 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 * [[http://www.saturnvalley.org/minemap]] : Growing world with ~5 players. Tourist attractions include the airship, the lighthouse, and several active water features.
 
+* [[https://ttys0.net/minecraft-map]] : A semi-private Spigot server. Map is rendered once an hour, and served directly out of GitHub via gh-pages branch. 
+
 * [[Weenmebrown|http://server.weenmebrown.com]] Just a private server, me and some friends. Updates every hour. Running Overviewer from Ubuntu Server 16.04 and hosting the same server with Apache. Whole thing takes about 90 minutes total initial render. Updates run about 10 minutes. Running it with Xeon processors has paid off!
 
 
@@ -37,9 +39,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 * [[http://sparkserver.no-ip.org:3333/index.html]] : Private survival and creative server for friends and family. Two survival worlds and one creative with different sizes and direction rendered with smooth day. Updates every 12 hours.
 
-* [[http://postimg.org/image/4ppwp0gj5/]] : A preview of a work-in-progress update to Overviewer to add support for HD texture rendering. This was rendered at 256x256 pixels per block vs the default 24x24. This small map (crop: (-50, 240, 75, 365)) took 11.8 GB of RAM and 10+ minutes to render on a Core i7 system and consumes 6.3 GB of disk space for storing the images. I recommend you don't go higher than 128 pixels for the texture size as there is really no need to zoom in quite this far. This is rendered using the Enhanced Photo Realism 256x256 HD resource pack.
-
-* [[https://ttys0.net/minecraft-map]] : A semi-private Spigot server. Map is rendered once an hour, and served directly out of GitHub via gh-pages branch.  
+* [[http://postimg.org/image/4ppwp0gj5/]] : A preview of a work-in-progress update to Overviewer to add support for HD texture rendering. This was rendered at 256x256 pixels per block vs the default 24x24. This small map (crop: (-50, 240, 75, 365)) took 11.8 GB of RAM and 10+ minutes to render on a Core i7 system and consumes 6.3 GB of disk space for storing the images. I recommend you don't go higher than 128 pixels for the texture size as there is really no need to zoom in quite this far. This is rendered using the Enhanced Photo Realism 256x256 HD resource pack. 
 
 * [[http://maps.myminecraft.org/]] : Multiple small creative and survival worlds with different sizes with smooth day/night mode. Updates every 5-6 hours.
 
