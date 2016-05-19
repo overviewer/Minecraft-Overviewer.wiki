@@ -61,6 +61,6 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 * [[BananaWorld|http://goo.gl/FPPZm2]] 23/03/2015 Private survival server.
 
-* [[Weenmebrown|http://minecraft.weenmebrown.com]] Just a private server, me and some friends. Updates every hour. Running Overviewer from Ubuntu 14.04 Server and hosting the page on an OS X Server. Whole thing takes about 90 minutes total initial render. Updates run about 10 minutes. Running it with Xeon processors has paid off!
+* [[Weenmebrown|http://server.weenmebrown.com]] Just a private server, me and some friends. Updates every hour. Running Overviewer from Ubuntu Server 16.04 and hosting the same server with Apache. Whole thing takes about 90 minutes total initial render. Updates run about 10 minutes. Running it with Xeon processors has paid off!
 
 * [[It's a hARDA world Lord of the Rings mod server|http://map.harda.tournier.org]] Publicly accessible server using Forge with the [[Lord of the Rings|http://lotrminecraftmod.wikia.com/wiki/The_Lord_of_the_Rings_Minecraft_Mod_Wiki]] and [[More Player Models|http://www.kodevelopment.nl/minecraft/moreplayermodels/]] mods. The 73 GB region files are rendered as a 424 GB map (yes, it's a huge one!). It is updated every night. It uses [[a modified version of The Overviewer|http://minecraft.tournier.org/]] in order to support the hundreds of blocks added by the LOTR mod. All information on [[our website|http://harda.tournier.org]]: you are all welcome onboard!
