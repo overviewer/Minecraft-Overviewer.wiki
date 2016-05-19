@@ -1,10 +1,6 @@
 Feel free to edit this page and put a link to your publicly available Minecraft world in the "User-Contributed Maps" section! (your map may be removed if the link becomes broken or your map is inaccessible)
 
 
-* [[It's a hARDA world Lord of the Rings mod server|http://map.harda.tournier.org]] Publicly accessible server using Forge with the [[Lord of the Rings|http://lotrminecraftmod.wikia.com/wiki/The_Lord_of_the_Rings_Minecraft_Mod_Wiki]] and [[More Player Models|http://www.kodevelopment.nl/minecraft/moreplayermodels/]] mods. The 73 GB region files are rendered as a 424 GB map (yes, it's a huge one!). It is updated every night. It uses [[a modified version of The Overviewer|http://minecraft.tournier.org/]] in order to support the hundreds of blocks added by the LOTR mod. All information on [[our website|http://harda.tournier.org]]: you are all welcome onboard!
-
-* [[Weenmebrown|http://server.weenmebrown.com]] Just a private server, me and some friends. Updates every hour. Running Overviewer from Ubuntu Server 16.04 and hosting the same server with Apache. Whole thing takes about 90 minutes total initial render. Updates run about 10 minutes. Running it with Xeon processors has paid off!
-
 ## Official Overviewer Example Map (ExMaple)
 [[http://overviewer.org/example/]] : regenerated every night from the latest Overviewer code and on-demand at developer's request; always uses every rendermode, no mods, no changes, just vanilla Overviewer
 
@@ -12,6 +8,11 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 [[http://overviewer.org/wow/]] : This was the World Of Warcraft project lead by RamsesA and the Cursecraft team. We host the wow map with a slightly customized version of Overviewer, but its roughly 26gigs in size and we had to make some changes to support the massive height variations in this map.
 
 ## User-contributed Maps (add your link here!)
+
+* [[It's a hARDA world Lord of the Rings mod server|http://map.harda.tournier.org]] Publicly accessible server using Forge with the [[Lord of the Rings|http://lotrminecraftmod.wikia.com/wiki/The_Lord_of_the_Rings_Minecraft_Mod_Wiki]] and [[More Player Models|http://www.kodevelopment.nl/minecraft/moreplayermodels/]] mods. The 73 GB region files are rendered as a 424 GB map (yes, it's a huge one!). It is updated every night. It uses [[a modified version of The Overviewer|http://minecraft.tournier.org/]] in order to support the hundreds of blocks added by the LOTR mod. All information on [[our website|http://harda.tournier.org]]: you are all welcome onboard!
+
+* [[Weenmebrown|http://server.weenmebrown.com]] Just a private server, me and some friends. Updates every hour. Running Overviewer from Ubuntu Server 16.04 and hosting the same server with Apache. Whole thing takes about 90 minutes total initial render. Updates run about 10 minutes. Running it with Xeon processors has paid off!
+
 * [[http://sparkserver.no-ip.org:3333/index.html]] : Private survival and creative server for friends and family. Two survival worlds and one creative with different sizes and direction rendered with smooth day. Updates every 12 hours.
 
 * [[http://postimg.org/image/4ppwp0gj5/]] : A preview of a work-in-progress update to Overviewer to add support for HD texture rendering. This was rendered at 256x256 pixels per block vs the default 24x24. This small map (crop: (-50, 240, 75, 365)) took 11.8 GB of RAM and 10+ minutes to render on a Core i7 system and consumes 6.3 GB of disk space for storing the images. I recommend you don't go higher than 128 pixels for the texture size as there is really no need to zoom in quite this far. This is rendered using the Enhanced Photo Realism 256x256 HD resource pack.
@@ -65,4 +66,3 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[MineCraft Muffin|https://www.minecraftmuffin.com/map]] - [[https://www.minecraftmuffin.com/map]]: Medium sized Feed the Beast Public Server, Approx 140 players total at this time. Running on 2x Intel 2.90GHz quad-core Xeons, 32GB RAM. Collective World size 5.4GB, Rendered map size 34.2GB. Full Render ~6 Hours, Update 15 Minutes (Scheduled task that runs every 3 hours). Just started adding markers and have got Player Markers to work correctly. Custom script to add last rendered time and next run time to Overviewer map.
 
 * [[BananaWorld|http://goo.gl/FPPZm2]] 23/03/2015 Private survival server.
-
