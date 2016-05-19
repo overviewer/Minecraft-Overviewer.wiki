@@ -11,7 +11,26 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 * [[It's a hARDA world Lord of the Rings mod server|http://map.harda.tournier.org]] Publicly accessible server using Forge with the [[Lord of the Rings|http://lotrminecraftmod.wikia.com/wiki/The_Lord_of_the_Rings_Minecraft_Mod_Wiki]] and [[More Player Models|http://www.kodevelopment.nl/minecraft/moreplayermodels/]] mods. The 73 GB region files are rendered as a 424 GB map (yes, it's a huge one!). It is updated every night. It uses [[a modified version of The Overviewer|http://minecraft.tournier.org/]] in order to support the hundreds of blocks added by the LOTR mod. All information on [[our website|http://harda.tournier.org]]: you are all welcome onboard!
 
+* [[http://www.MineZMap.com/|http://minezmap.com/]] : A highly customized Overviewer-rendered map of the popular MineZ server.  Searchable location markers, loot chest locations, MineZ wiki integration, Rei's minimap waypoint list exporter, and more!
+
+* [[http://minecraft.writhem.com/]] : 1.4 vanilla public server. will render many maps, including an example chunk with many block types visible; usually contains most plugins that are available in the [[Available Modifications]] wiki page for the latest overviewer branch.
+
+* [[www.worldofminecraft.de|http://map.minecraft.name]] : One of the oldest german creative server. This livemap has markers and a userlist.
+
+* [[http://mortalpowers.com/minemapi/]] : Small 7 person server map. ~19000 chunks ~150MB output size.  Generated using nice -n19 python gmap.py ~/world/ /super/workspace/mortalpowers.com/minemap/
+
+* [[TheDailyAutist|http://thedailyautist.com/map/]] : ~4.5K regions/~3.0M chunks (~13GB). Tiles use ~180GB for lighting + night rendermodes.
+
+* [[Langfordia|http://langfordia.org/maps/overview/]] : Midsize map on a private server.  ~17000 chunks, automated incremental updates every three hours take ~10 minutes.  [[c10t-generated flat maps|http://langfordia.org/maps]] are also publicly viewable.
+
+* [[Kingdom Plantar|http://antivapor.net/kingdomplantar]]: Small private survival server, ~5 people.
+
 * [[Weenmebrown|http://server.weenmebrown.com]] Just a private server, me and some friends. Updates every hour. Running Overviewer from Ubuntu Server 16.04 and hosting the same server with Apache. Whole thing takes about 90 minutes total initial render. Updates run about 10 minutes. Running it with Xeon processors has paid off!
+
+
+## Not Available
+
+* [[http://www.saturnvalley.org/minemap]] : Growing world with ~5 players. Tourist attractions include the airship, the lighthouse, and several active water features.
 
 * [[http://sparkserver.no-ip.org:3333/index.html]] : Private survival and creative server for friends and family. Two survival worlds and one creative with different sizes and direction rendered with smooth day. Updates every 12 hours.
 
@@ -21,25 +40,11 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 * [[https://ttys0.net/minecraft-map]] : A semi-private Spigot server. Map is rendered once an hour, and served directly out of GitHub via gh-pages branch.  
 
-* [[http://www.MineZMap.com/|http://minezmap.com/]] : A highly customized Overviewer-rendered map of the popular MineZ server.  Searchable location markers, loot chest locations, MineZ wiki integration, Rei's minimap waypoint list exporter, and more!
-
-* [[http://minecraft.writhem.com/]] : 1.4 vanilla public server. will render many maps, including an example chunk with many block types visible; usually contains most plugins that are available in the [[Available Modifications]] wiki page for the latest overviewer branch.
-
-* [[www.worldofminecraft.de|http://map.minecraft.name]] : One of the oldest german creative server. This livemap has markers and a userlist.
-
 * [[http://maps.myminecraft.org/]] : Multiple small creative and survival worlds with different sizes with smooth day/night mode. Updates every 5-6 hours.
 
 * [[http://minecraftonline.com/map/]] : Awesome, huge map ~500,000 chunks, day and night mode with biomes and full lighting.  Continuous incremental updates on quad i5, world directory on ramdrive, tile output on twin SSD drives in RAID-1.  Map occupies ~20GB, cache around 200GB.
 
 * [[Petit Serveur FR|http://sd-25559.dedibox.fr/overmap/]] : Private survival server. ~7 players. [Web site here.](http://sd-25559.dedibox.fr/site/) Runs [WarpMarkers](http://dev.bukkit.org/server-mods/warpmarkers/) and [PlayerMarkers](https://github.com/overviewer/Minecraft-Overviewer-Addons/tree/master/PlayerMarkers). Map size: 11.8 GB, world size 805M. Updated every 3 hours.
-
-* [[TheDailyAutist|http://thedailyautist.com/map/]] : ~4.5K regions/~3.0M chunks (~13GB). Tiles use ~180GB for lighting + night rendermodes.
-
-* [[http://mortalpowers.com/minemapi/]] : Small 7 person server map. ~19000 chunks ~150MB output size.  Generated using nice -n19 python gmap.py ~/world/ /super/workspace/mortalpowers.com/minemap/
-
-* [[Langfordia|http://langfordia.org/maps/overview/]] : Midsize map on a private server.  ~17000 chunks, automated incremental updates every three hours take ~10 minutes.  [[c10t-generated flat maps|http://langfordia.org/maps]] are also publicly viewable.
-
-* [[http://www.saturnvalley.org/minemap]] : Growing world with ~5 players. Tourist attractions include the airship, the lighthouse, and several active water features.
 
 * [[http://mc.valkyr.com.au/map/]] : Creative, Survival and 'Starting/Noob' worlds in day and night modes.  The Survival map is ~350km2 using around 110gb of storage.  A full render takes ~30 hours.  Server is Australian based and using SSD's etc. Higher than default maxzoom, shows in-game time.
 
@@ -56,8 +61,6 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://mc.pwn.sk/map/]]: whitelist-only small server with ~7-8 players; running on a small vps (2cores, 1gb ram); full render ~25 mins, update ~6min
 
 * [[http://ren.mcmaps.cc/221/#/1352/64/-1171/-7/0/0]] Medieval Fantasy map by dancsa222
-
-* [[Kingdom Plantar|http://antivapor.net/kingdomplantar]]: Small private survival server, ~5 people.
 
 * [[moonlight|https://mc.mnl-shadow.net/map]]: Private survival server.
 
