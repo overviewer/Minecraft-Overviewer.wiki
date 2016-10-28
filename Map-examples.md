@@ -33,7 +33,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 * [[https://ttys0.net/minecraft-map]] : A semi-private Spigot server. Map is rendered once an hour, and served directly out of GitHub via gh-pages branch. 
 
-* [[Weenmebrown|http://minecraft.weenmebrown.com]] Just a private server, me and some friends. Updates every hour. Running Overviewer from Ubuntu Server 16.04 and hosting the same server with Apache. Whole thing takes about 90 minutes total initial render. Updates run about 10 minutes. Running it with Xeon processors has paid off!
+* [[Weenmebrown|http://minecraft.weenmebrown.com/map]] Just a private server, me and some friends. Updates every hour. Running Overviewer from Ubuntu Server 16.04 and hosting the same server with Apache. Whole thing takes about 90 minutes total initial render. Updates run about 10 minutes. Running it with Xeon processors has paid off!
 
 * [[BradCraft Map|http://map.bradgillap.com]] & [[BradCraft Website|http://bradgillap.com/mc]] Public spigot server features EpicWorldGenerator terrain. Maps are rendered once every 4 hours. Notable configuration options can be found at [[My Github Page|https://github.com/bradgillap/minecraftrealm/blob/master/overviewer/config.py]]. As of 29/06/2016 the size is currently **2.8GB** for **1000x1000 filled in Lobby,world,world_nether,The_end**. We recently inherited another server's map and are looking for smaller perhaps jpg solutions to offer those refugees map generation. 
 
