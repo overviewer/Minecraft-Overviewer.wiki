@@ -23,8 +23,6 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 * [[http://mortalpowers.com/minemapi/]] : Small 7 person server map. ~19000 chunks ~150MB output size.  Generated using nice -n19 python gmap.py ~/world/ /super/workspace/mortalpowers.com/minemap/
 
-* [[TheDailyAutist|http://thedailyautist.com/map/]] : ~4.5K regions/~3.0M chunks (~13GB). Tiles use ~180GB for lighting + night rendermodes.
-
 * [[Langfordia|http://langfordia.org/maps/overview/]] : Midsize map on a private server.  ~17000 chunks, automated incremental updates every three hours take ~10 minutes.  [[c10t-generated flat maps|http://langfordia.org/maps]] are also publicly viewable.
 
 * [[Kingdom Plantar|http://antivapor.net/kingdomplantar]]: Small private survival server, ~5 people.
