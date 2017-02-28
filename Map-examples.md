@@ -35,6 +35,8 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 * [[BradCraft Map|http://map.bradgillap.com]] & [[BradCraft Website|http://bradgillap.com/mc]] Public spigot server features EpicWorldGenerator terrain. Maps are rendered once every 4 hours. Notable configuration options can be found at [[My Github Page|https://github.com/bradgillap/minecraftrealm/blob/master/overviewer/config.py]]. As of 29/06/2016 the size is currently **2.8GB** for **1000x1000 filled in Lobby,world,world_nether,The_end**. We recently inherited another server's map and are looking for smaller perhaps jpg solutions to offer those refugees map generation. 
 
+* [[Preta Realm|http://pretarealm.sytes.net]] Private server among friends, updates at 4am GMT. Pretty bland, yay.
+
 
 ## Not Available
 
