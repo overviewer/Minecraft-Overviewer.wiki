@@ -37,7 +37,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 * [[Preta Realm|http://pretarealm.sytes.net]] Private server among friends, updates at 4am GMT. Pretty bland, yay.
 
-* [[The Land of OBOY|http://oboy.smilebasicsource.com:49000/minecraft]] About 10 people doing fun builds nonstop in survival. Map updates every hour; mines/nether update once per day.
+* [[The Land of OBOY|http://oboy.smilebasicsource.com:49000/minecraft]] About 10 people doing fun builds nonstop in vanilla survival. Map updates every hour; mines/nether update once per day.
 
 ## Not Available
 
