@@ -9,7 +9,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 ## User-contributed Maps (add your link here!)
 
-* [Polhems School in Gävle & Swedish mapping cadastral and land registration authority](ftp://download-open.lantmateriet.se/MC-exempel/Polhem/index.html) : Students at the Polhems School in Gävle have built an exact copy of houses and buildings in Minecraft based on the map-information from the Swedish mapping cadastral and land registration authority. Click on the link: [Polhems School in Gävle & Swedish mapping cadastral and land registration authority](ftp://download-open.lantmateriet.se/MC-exempel/Polhem/index.html)
+* [Polhems School in Gävle & Swedish mapping cadastral and land registration authority](ftp://download-open.lantmateriet.se/MC-exempel/Polhem/index.html) : Students at the Polhems School in Gävle have built an exact copy of houses and buildings in Minecraft based on the map-information from the Swedish mapping cadastral and land registration authority. 
 
 * [[Swedish mapping caastral and land registration authority|http://www.lantmateriet.se/sv/Kartor-och-geografisk-information/Kartor/oppna-data/hamta-filer-till-minecraft/]] : Here you can download files to Minecraft for all Sweden's municipalities, the resolution is 8x8 meters per block. You can find the municipalities via text or map search below. You can download all Sweden's municipalities in a single file - but note that the download file size is 11GB as compressed and becomes approximately 114GB when it is packed.
 
