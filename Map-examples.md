@@ -9,6 +9,10 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 ## User-contributed Maps (add your link here!)
 
+* [[Polhems School in Gävle & Swedish mapping cadastral and land registration authority|ftp://download-open.lantmateriet.se/MC-exempel/Polhem/index.html]] : Students at the Polhems School in Gävle have built an exact copy of houses and buildings in Minecraft based on the map-information from the Swedish mapping cadastral and land registration authority. 
+
+* [[Swedish mapping cadastral and land registration authority|http://www.lantmateriet.se/sv/Kartor-och-geografisk-information/Kartor/oppna-data/hamta-filer-till-minecraft/]] : Here you can download files to Minecraft for all Sweden's municipalities, the resolution is 8x8 meters per block. You can find the municipalities via text or map search below. You can download all Sweden's municipalities in a single file - but note that the download file size is 11GB as compressed and becomes approximately 114GB when it is packed.
+
 * [[It's a hARDA world Lord of the Rings mod server|http://map.harda.tournier.org]] Publicly accessible server using Forge with the [[Lord of the Rings|http://lotrminecraftmod.wikia.com/wiki/The_Lord_of_the_Rings_Minecraft_Mod_Wiki]] and [[More Player Models|http://www.kodevelopment.nl/minecraft/moreplayermodels/]] mods. The 73 GB region files are rendered as a 424 GB map (yes, it's a huge one!). It is updated every night. It uses [[a modified version of The Overviewer|http://minecraft.tournier.org/]] in order to support the hundreds of blocks added by the LOTR mod. All information on [[our website|http://harda.tournier.org]]: you are all welcome onboard!
 
 * [[Wynncraft|https://map.wynncraft.com/]] : A custom made MMORPG server with a highly customized map which dynamically adds icons from quest files and allows players to see themselves in game (detected by IP).
