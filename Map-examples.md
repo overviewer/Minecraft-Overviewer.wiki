@@ -8,6 +8,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 [[http://overviewer.org/wow/]] : This was the World Of Warcraft project lead by RamsesA and the Cursecraft team. We host the wow map with a slightly customized version of Overviewer, but its roughly 26gigs in size and we had to make some changes to support the massive height variations in this map.
 
 ## User-contributed Maps (add your link here!)
+* [Giant to-scale custom map of the earth (27k*13k blocks)](http://play.navalclash.net) : Modless server, clean render of the earthmap on http://navalclash.net. Build your own ships, subs, aircraft, tanks, carriers, helicopters, and more in our creative shipyard world and spawn them to fight other players with custom weapons and navigational controls in our giant realistic earth map. Join on 1.12 - play.navalclash.net
 
 * [Polhems School in Gävle & Swedish mapping cadastral and land registration authority](ftp://download-open.lantmateriet.se/MC-exempel/Polhem/index.html) : Students at the Polhems School in Gävle have built an exact copy of houses and buildings in Minecraft based on the map-information from the Swedish mapping cadastral and land registration authority. 
 
