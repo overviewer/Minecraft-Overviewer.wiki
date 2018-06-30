@@ -1,5 +1,7 @@
 Feel free to edit this page and put a link to your publicly available Minecraft world in the "User-Contributed Maps" section! (your map may be removed if the link becomes broken or your map is inaccessible)
 
+## OB Minecraft Server Maps
+[[https://ob-mc.net/maps]] : generated twice daily for all servers. Maps show realtime player makers using a small piece of javascript and a home grown plugin to output player world and coordinates.
 
 ## Official Overviewer Example Map (ExMaple)
 [[http://overviewer.org/example/]] : regenerated every night from the latest Overviewer code and on-demand at developer's request; always uses every rendermode, no mods, no changes, just vanilla Overviewer
