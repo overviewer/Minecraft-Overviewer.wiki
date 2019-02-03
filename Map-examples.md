@@ -52,6 +52,8 @@ As seen on LetsPlay, the official server for Lapito's Galacticraft for 1.12! The
 
 * [[Barts World - Minecraft 1.13|https://map.sebastian-fritz.net]] 2 People in vanilla survival on Ubuntu 18.04 running Overviewer with Minecraft113 pull request - updated once per day.
 
+*  [[MC-GTM - GTA In Minecraft | https://grandtheftmc.net/map]] The largest GTA server offering a variety of guns, cars, houses, and much more! Join at mc-gtm.net.
+
 ## Not Available
 
 
