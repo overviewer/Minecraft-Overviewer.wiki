@@ -11,14 +11,9 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 ## User-contributed Maps (add your link here!)
 
-* [Lapito's Galacticraft Official Server Map](https://satellite.thebobsgamingnetwork.net/#/-4665/64/9117/-10/world/Overviewer%20Render%20(lighting)) 
-As seen on LetsPlay, the official server for Lapito's Galacticraft for 1.12! The map reset for this is due on December 31st, 2018. This survival world is ** 30k by 30k! ** Find the instructions to join this awesome modded server at  [thebobsgamingnetwork.net!](https://lapitos.thebobsgamingnetwork.net?ref=mcoverviewergit).
-
 * [Giant to-scale custom map of the earth (27k*13k blocks)](http://play.navalclash.net) : Modless server, clean render of the earthmap on http://navalclash.net. Build your own ships, subs, aircraft, tanks, carriers, helicopters, and more in our creative shipyard world and spawn them to fight other players with custom weapons and navigational controls in our giant realistic earth map. Join on 1.12 - play.navalclash.net
 
 * [Polhems School in Gävle & Swedish mapping cadastral and land registration authority](ftp://download-open.lantmateriet.se/MC-exempel/Polhem/index.html) : Students at the Polhems School in Gävle have built an exact copy of houses and buildings in Minecraft based on the map-information from the Swedish mapping cadastral and land registration authority. 
-
-* [[Swedish mapping caastral and land registration authority|http://www.lantmateriet.se/sv/Kartor-och-geografisk-information/Kartor/oppna-data/hamta-filer-till-minecraft/]] : Here you can download files to Minecraft for all Sweden's municipalities, the resolution is 8x8 meters per block. You can find the municipalities via text or map search below. You can download all Sweden's municipalities in a single file - but note that the download file size is 11GB as compressed and becomes approximately 114GB when it is packed.
 
 * [[It's a hARDA world Lord of the Rings mod server|http://map.harda.tournier.org]] Publicly accessible server using Forge with the [[Lord of the Rings|http://lotrminecraftmod.wikia.com/wiki/The_Lord_of_the_Rings_Minecraft_Mod_Wiki]] and [[More Player Models|http://www.kodevelopment.nl/minecraft/moreplayermodels/]] mods. The 73 GB region files are rendered as a 424 GB map (yes, it's a huge one!). It is updated every night. It uses [[a modified version of The Overviewer|http://minecraft.tournier.org/]] in order to support the hundreds of blocks added by the LOTR mod. All information on [[our website|http://harda.tournier.org]]: you are all welcome onboard!
 
@@ -53,6 +48,8 @@ As seen on LetsPlay, the official server for Lapito's Galacticraft for 1.12! The
 * [[Barts World - Minecraft 1.13|https://map.sebastian-fritz.net]] 2 People in vanilla survival on Ubuntu 18.04 running Overviewer with Minecraft113 pull request - updated once per day.
 
 *  [[MC-GTM - GTA In Minecraft | https://grandtheftmc.net/map]] The largest GTA server offering a variety of guns, cars, houses, and much more! Join at mc-gtm.net.
+
+* [[map|https://henpenben.com/hosting/minecraft/map/index.html]] it's a survival map in 1.14
 
 ## Not Available
 
@@ -90,3 +87,9 @@ As seen on LetsPlay, the official server for Lapito's Galacticraft for 1.12! The
 * [[MineCraft Muffin|https://www.minecraftmuffin.com/map]] - [[https://www.minecraftmuffin.com/map]]: Medium sized Feed the Beast Public Server, Approx 140 players total at this time. Running on 2x Intel 2.90GHz quad-core Xeons, 32GB RAM. Collective World size 5.4GB, Rendered map size 34.2GB. Full Render ~6 Hours, Update 15 Minutes (Scheduled task that runs every 3 hours). Just started adding markers and have got Player Markers to work correctly. Custom script to add last rendered time and next run time to Overviewer map.
 
 * [[BananaWorld|http://goo.gl/FPPZm2]] 23/03/2015 Private survival server.
+
+* [Lapito's Galacticraft Official Server Map](https://satellite.thebobsgamingnetwork.net/#/-4665/64/9117/-10/world/Overviewer%20Render%20(lighting)) 
+As seen on LetsPlay, the official server for Lapito's Galacticraft for 1.12! The map reset for this is due on December 31st, 2018. This survival world is ** 30k by 30k! ** Find the instructions to join this awesome modded server at  [thebobsgamingnetwork.net!](https://lapitos.thebobsgamingnetwork.net?ref=mcoverviewergit).
+
+
+* [[Swedish mapping caastral and land registration authority|http://www.lantmateriet.se/sv/Kartor-och-geografisk-information/Kartor/oppna-data/hamta-filer-till-minecraft/]] : Here you can download files to Minecraft for all Sweden's municipalities, the resolution is 8x8 meters per block. You can find the municipalities via text or map search below. You can download all Sweden's municipalities in a single file - but note that the download file size is 11GB as compressed and becomes approximately 114GB when it is packed.
