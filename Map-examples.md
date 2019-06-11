@@ -31,28 +31,13 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 * [[Langfordia|http://langfordia.org/maps/overview/]] : Midsize map on a private server.  ~17000 chunks, automated incremental updates every three hours take ~10 minutes.  [[c10t-generated flat maps|http://langfordia.org/maps]] are also publicly viewable.
 
-* [[Kingdom Plantar|http://antivapor.net/kingdomplantar]]: Small private survival server, ~5 people.
-
-* [[http://www.saturnvalley.org/minemap]] : Growing world with ~5 players. Tourist attractions include the airship, the lighthouse, and several active water features.
-
-* [[http://minecraft-map.ttys0.net]] : A semi-private Spigot server. Map is rendered once an hour, and served via AWS S3 bucket. 
-
-* [[Weenmebrown|http://minecraft.weenmebrown.com]] Just a private server, me and some friends. Updates every hour. Running Overviewer from Ubuntu Server 16.04 and hosting the same server with Apache. Whole thing takes about 15 minutes total initial render. Updates run about 2 minutes. Running it with Xeon processors has paid off!
-
-* [[BradCraft Map|http://map.bradgillap.com]] & [[BradCraft Website|http://bradgillap.com/mc]] Public spigot server features EpicWorldGenerator terrain. Maps are rendered once every 4 hours. Notable configuration options can be found at [[My Github Page|https://github.com/bradgillap/minecraftrealm/blob/master/overviewer/config.py]]. As of 29/06/2016 the size is currently **2.8GB** for **1000x1000 filled in Lobby,world,world_nether,The_end**. We recently inherited another server's map and are looking for smaller perhaps jpg solutions to offer those refugees map generation. 
-
-* [[Preta Realm|http://pretarealm.sytes.net]] Private server among friends, updates at 4am GMT. Pretty bland, yay.
-
-* [[The Land of OBOY|http://oboy.smilebasicsource.com:49000/minecraft]] About 10 people doing fun builds nonstop in vanilla survival. Map updates every hour; mines/nether update once per day.
-
 * [[Barts World - Minecraft 1.13|https://map.sebastian-fritz.net]] 2 People in vanilla survival on Ubuntu 18.04 running Overviewer with Minecraft113 pull request - updated once per day.
 
 *  [[MC-GTM - GTA In Minecraft | https://grandtheftmc.net/map]] The largest GTA server offering a variety of guns, cars, houses, and much more! Join at mc-gtm.net.
 
-* [[map|https://henpenben.com/hosting/minecraft/map/index.html]] it's a survival map in 1.14
+* [[map|https://henpenben.com/hosting/minecraft/map/index.html]] vanilla survival map in 1.14 with a couple of people
 
 ## Not Available
-
 
 * [[http://sparkserver.no-ip.org:3333/index.html]] : Private survival and creative server for friends and family. Two survival worlds and one creative with different sizes and direction rendered with smooth day. Updates every 12 hours.
 
@@ -91,5 +76,18 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [Lapito's Galacticraft Official Server Map](https://satellite.thebobsgamingnetwork.net/#/-4665/64/9117/-10/world/Overviewer%20Render%20(lighting)) 
 As seen on LetsPlay, the official server for Lapito's Galacticraft for 1.12! The map reset for this is due on December 31st, 2018. This survival world is ** 30k by 30k! ** Find the instructions to join this awesome modded server at  [thebobsgamingnetwork.net!](https://lapitos.thebobsgamingnetwork.net?ref=mcoverviewergit).
 
-
 * [[Swedish mapping caastral and land registration authority|http://www.lantmateriet.se/sv/Kartor-och-geografisk-information/Kartor/oppna-data/hamta-filer-till-minecraft/]] : Here you can download files to Minecraft for all Sweden's municipalities, the resolution is 8x8 meters per block. You can find the municipalities via text or map search below. You can download all Sweden's municipalities in a single file - but note that the download file size is 11GB as compressed and becomes approximately 114GB when it is packed.
+
+* [[Kingdom Plantar|http://antivapor.net/kingdomplantar]]: Small private survival server, ~5 people.
+
+* [[http://www.saturnvalley.org/minemap]] : Growing world with ~5 players. Tourist attractions include the airship, the lighthouse, and several active water features.
+
+* [[http://minecraft-map.ttys0.net]] : A semi-private Spigot server. Map is rendered once an hour, and served via AWS S3 bucket. 
+
+* [[Weenmebrown|http://minecraft.weenmebrown.com]] Just a private server, me and some friends. Updates every hour. Running Overviewer from Ubuntu Server 16.04 and hosting the same server with Apache. Whole thing takes about 15 minutes total initial render. Updates run about 2 minutes. Running it with Xeon processors has paid off!
+
+* [[BradCraft Map|http://map.bradgillap.com]] & [[BradCraft Website|http://bradgillap.com/mc]] Public spigot server features EpicWorldGenerator terrain. Maps are rendered once every 4 hours. Notable configuration options can be found at [[My Github Page|https://github.com/bradgillap/minecraftrealm/blob/master/overviewer/config.py]]. As of 29/06/2016 the size is currently **2.8GB** for **1000x1000 filled in Lobby,world,world_nether,The_end**. We recently inherited another server's map and are looking for smaller perhaps jpg solutions to offer those refugees map generation. 
+
+* [[Preta Realm|http://pretarealm.sytes.net]] Private server among friends, updates at 4am GMT. Pretty bland, yay.
+
+* [[The Land of OBOY|http://oboy.smilebasicsource.com:49000/minecraft]] About 10 people doing fun builds nonstop in vanilla survival. Map updates every hour; mines/nether update once per day.
