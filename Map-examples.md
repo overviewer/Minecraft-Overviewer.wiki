@@ -13,21 +13,13 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 * [Giant to-scale custom map of the earth (27k*13k blocks)](http://play.navalclash.net) : Modless server, clean render of the earthmap on http://navalclash.net. Build your own ships, subs, aircraft, tanks, carriers, helicopters, and more in our creative shipyard world and spawn them to fight other players with custom weapons and navigational controls in our giant realistic earth map. Join on 1.12 - play.navalclash.net
 
-* [Polhems School in Gävle & Swedish mapping cadastral and land registration authority](ftp://download-open.lantmateriet.se/MC-exempel/Polhem/index.html) : Students at the Polhems School in Gävle have built an exact copy of houses and buildings in Minecraft based on the map-information from the Swedish mapping cadastral and land registration authority. 
-
 * [[It's a hARDA world Lord of the Rings mod server|http://map.harda.tournier.org]] Publicly accessible server using Forge with the [[Lord of the Rings|http://lotrminecraftmod.wikia.com/wiki/The_Lord_of_the_Rings_Minecraft_Mod_Wiki]] and [[More Player Models|http://www.kodevelopment.nl/minecraft/moreplayermodels/]] mods. The 73 GB region files are rendered as a 424 GB map (yes, it's a huge one!). It is updated every night. It uses [[a modified version of The Overviewer|http://minecraft.tournier.org/]] in order to support the hundreds of blocks added by the LOTR mod. All information on [[our website|http://harda.tournier.org]]: you are all welcome onboard!
 
 * [[Wynncraft|https://map.wynncraft.com/]] : A custom made MMORPG server with a highly customized map which dynamically adds icons from quest files and allows players to see themselves in game (detected by IP).
 
 * [[http://www.MineZMap.com/|http://minezmap.com/]] : A highly customized Overviewer-rendered map of the popular MineZ server.  Searchable location markers, loot chest locations, MineZ wiki integration, Rei's minimap waypoint list exporter, and more!
 
-* [[http://www.ethancentaurai.com/minecraft/overview/]] : A small-ish multiplayer server frequented by a husband-and-wife team and their friends. Lots of custom POI icons, most of which can be toggled on or off. Updated every week or so.
-
-* [[http://minecraft.writhem.com/]] : 1.4 vanilla public server. will render many maps, including an example chunk with many block types visible; usually contains most plugins that are available in the [[Available Modifications]] wiki page for the latest overviewer branch.
-
 * [[www.worldofminecraft.de|http://map.minecraft.name]] : One of the oldest german creative server. This livemap has markers and a userlist.
-
-* [[http://mortalpowers.com/minemapi/]] : Small 7 person server map. ~19000 chunks ~150MB output size.  Generated using nice -n19 python gmap.py ~/world/ /super/workspace/mortalpowers.com/minemap/
 
 * [[Langfordia|http://langfordia.org/maps/overview/]] : Midsize map on a private server.  ~17000 chunks, automated incremental updates every three hours take ~10 minutes.  [[c10t-generated flat maps|http://langfordia.org/maps]] are also publicly viewable.
 
@@ -91,3 +83,11 @@ As seen on LetsPlay, the official server for Lapito's Galacticraft for 1.12! The
 * [[Preta Realm|http://pretarealm.sytes.net]] Private server among friends, updates at 4am GMT. Pretty bland, yay.
 
 * [[The Land of OBOY|http://oboy.smilebasicsource.com:49000/minecraft]] About 10 people doing fun builds nonstop in vanilla survival. Map updates every hour; mines/nether update once per day.
+
+* [Polhems School in Gävle & Swedish mapping cadastral and land registration authority](ftp://download-open.lantmateriet.se/MC-exempel/Polhem/index.html) : Students at the Polhems School in Gävle have built an exact copy of houses and buildings in Minecraft based on the map-information from the Swedish mapping cadastral and land registration authority. 
+
+* [[http://www.ethancentaurai.com/minecraft/overview/]] : A small-ish multiplayer server frequented by a husband-and-wife team and their friends. Lots of custom POI icons, most of which can be toggled on or off. Updated every week or so.
+
+* [[http://minecraft.writhem.com/]] : 1.4 vanilla public server. will render many maps, including an example chunk with many block types visible; usually contains most plugins that are available in the [[Available Modifications]] wiki page for the latest overviewer branch.
+
+* [[http://mortalpowers.com/minemapi/]] : Small 7 person server map. ~19000 chunks ~150MB output size.  Generated using nice -n19 python gmap.py ~/world/ /super/workspace/mortalpowers.com/minemap/
