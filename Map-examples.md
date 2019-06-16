@@ -17,6 +17,8 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 * [[Wynncraft|https://map.wynncraft.com/]] : A custom made MMORPG server with a highly customized map which dynamically adds icons from quest files and allows players to see themselves in game (detected by IP).
 
+* [[Retro Minecraft|https://portal.retrominecraft.com/overviewer/]] : Retro Minecraft is a Beta 1.7.3 Minecraft server that renders an overviewer map every 24-48 hours.
+
 * [[http://www.MineZMap.com/|http://minezmap.com/]] : A highly customized Overviewer-rendered map of the popular MineZ server.  Searchable location markers, loot chest locations, MineZ wiki integration, Rei's minimap waypoint list exporter, and more!
 
 * [[www.worldofminecraft.de|http://map.minecraft.name]] : One of the oldest german creative server. This livemap has markers and a userlist.
