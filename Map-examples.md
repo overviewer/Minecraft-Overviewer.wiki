@@ -31,6 +31,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 * [[map|https://henpenben.com/hosting/minecraft/map/index.html]] vanilla survival map in 1.14 with a couple of people
 
+* [[mine.rerre.net:8123|http://mine.rerre.net:8123/?worldname=Bentolandia&mapname=surface&zoom=4&x=142&y=64&z=-235]] BENTOLANDIA survival map in 1.14.2 - 🇧🇷
 ## Not Available
 
 * [[http://sparkserver.no-ip.org:3333/index.html]] : Private survival and creative server for friends and family. Two survival worlds and one creative with different sizes and direction rendered with smooth day. Updates every 12 hours.
