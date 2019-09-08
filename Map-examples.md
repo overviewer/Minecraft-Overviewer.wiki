@@ -43,7 +43,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 * [[http://maps.myminecraft.org/]] : Multiple small creative and survival worlds with different sizes with smooth day/night mode. Updates every 5-6 hours.
 
-* [[http://minecraftonline.com/map/]] : Awesome, huge map ~500,000 chunks, day and night mode with biomes and full lighting.  Continuous incremental updates on quad i5, world directory on ramdrive, tile output on twin SSD drives in RAID-1.  Map occupies ~20GB, cache around 200GB.
+* [[http://minecraftonline.com/map/]] : Awesome, huge map ~500,000 chunks, day and night mode with biomes and full lighting.  Continuous incremental updates on quad i5, world directory on ramdrive, tile output on twin SSD drives in RAID-1.  Map occupies ~43GB, cache around 200GB. Map icons are linked to player maintained wiki pages with information and history about the builds http://minecraftonline.com/wiki/Main_Page
 
 * [[Petit Serveur FR|http://sd-25559.dedibox.fr/overmap/]] : Private survival server. ~7 players. [Web site here.](http://sd-25559.dedibox.fr/site/) Runs [WarpMarkers](http://dev.bukkit.org/server-mods/warpmarkers/) and [PlayerMarkers](https://github.com/overviewer/Minecraft-Overviewer-Addons/tree/master/PlayerMarkers). Map size: 11.8 GB, world size 805M. Updated every 3 hours.
 
