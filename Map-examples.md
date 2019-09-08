@@ -35,6 +35,8 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 * [[dynmap.mathias.eu.org|https://dynmap.mathias.eu.org/]] 1.14.4 test map generated in 03h 16m 29s and contains 1 398 101 tiles for a size of 52G served trough cloudflare with railgun.
 
+* [[http://minecraftonline.com/map/]] : Awesome, huge map ~500,000 chunks, day and night mode with biomes and full lighting.  Continuous incremental updates on quad i5, world directory on ramdrive, tile output on twin SSD drives in RAID-1.  Map occupies ~43GB, cache around 200GB. Map icons are linked to player maintained wiki pages with information and history about the builds http://minecraftonline.com/wiki/Main_Page
+
 ## Not Available
 
 * [[http://sparkserver.no-ip.org:3333/index.html]] : Private survival and creative server for friends and family. Two survival worlds and one creative with different sizes and direction rendered with smooth day. Updates every 12 hours.
@@ -42,8 +44,6 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://postimg.org/image/4ppwp0gj5/]] : A preview of a work-in-progress update to Overviewer to add support for HD texture rendering. This was rendered at 256x256 pixels per block vs the default 24x24. This small map (crop: (-50, 240, 75, 365)) took 11.8 GB of RAM and 10+ minutes to render on a Core i7 system and consumes 6.3 GB of disk space for storing the images. I recommend you don't go higher than 128 pixels for the texture size as there is really no need to zoom in quite this far. This is rendered using the Enhanced Photo Realism 256x256 HD resource pack. 
 
 * [[http://maps.myminecraft.org/]] : Multiple small creative and survival worlds with different sizes with smooth day/night mode. Updates every 5-6 hours.
-
-* [[http://minecraftonline.com/map/]] : Awesome, huge map ~500,000 chunks, day and night mode with biomes and full lighting.  Continuous incremental updates on quad i5, world directory on ramdrive, tile output on twin SSD drives in RAID-1.  Map occupies ~43GB, cache around 200GB. Map icons are linked to player maintained wiki pages with information and history about the builds http://minecraftonline.com/wiki/Main_Page
 
 * [[Petit Serveur FR|http://sd-25559.dedibox.fr/overmap/]] : Private survival server. ~7 players. [Web site here.](http://sd-25559.dedibox.fr/site/) Runs [WarpMarkers](http://dev.bukkit.org/server-mods/warpmarkers/) and [PlayerMarkers](https://github.com/overviewer/Minecraft-Overviewer-Addons/tree/master/PlayerMarkers). Map size: 11.8 GB, world size 805M. Updated every 3 hours.
 
