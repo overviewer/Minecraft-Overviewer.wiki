@@ -35,7 +35,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 * [[dynmap.mathias.eu.org|https://dynmap.mathias.eu.org/]] 1.14.4 test map generated in 03h 16m 29s and contains 1 398 101 tiles for a size of 52G served trough cloudflare with railgun.
 
-* [[http://minecraftonline.com/map/]] : Awesome, huge map ~500,000 chunks, day and night mode with biomes and full lighting.  Continuous incremental updates on quad i5, world directory on ramdrive, tile output on twin SSD drives in RAID-1.  Map occupies ~43GB, cache around 200GB. Map icons are linked to player maintained wiki pages with information and history about the builds http://minecraftonline.com/wiki/Main_Page
+* [[http://minecraftonline.com/map/]] : Awesome, huge map ~1,000,000 chunks, day and night mode with biomes and full lighting.  Continuous incremental updates on quad i5, world directory on ramdrive, tile output on twin SSD drives in RAID-1.  Map occupies ~43GB, cache around 200GB. Map icons are linked to player maintained wiki pages with information and history about the builds http://minecraftonline.com/wiki/Main_Page
 
 ## Not Available
 
