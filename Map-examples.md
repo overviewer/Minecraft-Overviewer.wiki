@@ -1,5 +1,8 @@
 Feel free to edit this page and put a link to your publicly available Minecraft world in the "User-Contributed Maps" section! (your map may be removed if the link becomes broken or your map is inaccessible)
 
+## Flexas
+[[https://idunn.freelancis.net/flexas]] : generated every once and then. This maps shows the evolution of the same map at different stages.
+
 ## OB Minecraft Server Maps
 [[https://ob-mc.net/maps]] : generated twice daily for all servers. Maps show realtime player makers using a small piece of javascript and a home grown plugin to output player world and coordinates.
 
