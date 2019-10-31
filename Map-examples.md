@@ -40,6 +40,8 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 * [[http://minecraftonline.com/map/]] : Awesome, huge map ~1,000,000 chunks, day and night mode with biomes and full lighting.  Continuous incremental updates on quad i5, world directory on ramdrive, tile output on twin SSD drives in RAID-1.  Map occupies ~43GB, cache around 200GB. Map icons are linked to player maintained wiki pages with information and history about the builds http://minecraftonline.com/wiki/Main_Page
 
+* [[mcmap.lselter.co.uk|https://mcmap.lselter.co.uk]]: Survival world radius 10,000 dimensions, private minecraft server. Rendered every 20 minutes. Still updating settings, currently rendered Overworld day with biomes and nether and end.
+
 ## Not Available
 
 * [[http://sparkserver.no-ip.org:3333/index.html]] : Private survival and creative server for friends and family. Two survival worlds and one creative with different sizes and direction rendered with smooth day. Updates every 12 hours.
