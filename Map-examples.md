@@ -28,7 +28,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 * [[Langfordia|http://langfordia.org/maps/overview/]] : Midsize map on a private server.  ~17000 chunks, automated incremental updates every three hours take ~10 minutes.  [[c10t-generated flat maps|http://langfordia.org/maps]] are also publicly viewable.
 
-* [[Barts World - Minecraft 1.13|https://map.sebastian-fritz.net]] 2 People in vanilla survival on Ubuntu 18.04 running Overviewer with Minecraft113 pull request - updated once per day.
+* [[Barts World - Minecraft 1.14.4|https://map.sebastian-fritz.net]] 2-6 People in vanilla survival on Ubuntu 18.04 running Overviewer with latest Git - updated once a week.
 
 *  [[MC-GTM - GTA In Minecraft | https://grandtheftmc.net/map]] The largest GTA server offering a variety of guns, cars, houses, and much more! Join at mc-gtm.net.
 
