@@ -1,8 +1,5 @@
 Feel free to edit this page and put a link to your publicly available Minecraft world in the "User-Contributed Maps" section! (your map may be removed if the link becomes broken or your map is inaccessible)
 
-## OB Minecraft Server Maps
-[[https://ob-mc.net/maps]] : generated twice daily for all servers. Maps show realtime player makers using a small piece of javascript and a home grown plugin to output player world and coordinates.
-
 ## Official Overviewer Example Map (ExMaple)
 [[http://overviewer.org/example/]] : regenerated every night from the latest Overviewer code and on-demand at developer's request; always uses every rendermode, no mods, no changes, just vanilla Overviewer
 
@@ -14,6 +11,8 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[Wynncraft|https://map.wynncraft.com/]] : A custom made MMORPG server with a highly customized map which dynamically adds icons from quest files and allows players to see themselves in game (detected by IP).
 
 * [[http://www.MineZMap.com/|http://minezmap.com/]] : A highly customized Overviewer-rendered map of the popular MineZ server.  Searchable location markers, loot chest locations, MineZ wiki integration, Rei's minimap waypoint list exporter, and more!
+
+* [[OB Minecraft Server Maps|https://ob-mc.net/maps]] : generated twice daily for all servers. Maps show realtime player makers using a small piece of javascript and a home grown plugin to output player world and coordinates.
 
 * [[www.worldofminecraft.de|http://map.minecraft.name]] : One of the oldest german creative server. This livemap has markers and a userlist.
 
