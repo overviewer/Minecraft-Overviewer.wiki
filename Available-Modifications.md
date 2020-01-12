@@ -2,6 +2,8 @@ Listed below are modifications that advanced users may choose to implement into 
 
 ## Modifications for Overviewer 0.9+
 ***
+**Minecraft-Player-Locations** [[https://github.com/ArchmageInc/minecraft-player-locations]] - A way to display current player locations in Minecraft on a rendered Overviewer map. Works for Minecraft 1.13 and above and uses RCON and a NodeJS server. 1.13 and below fix also available through minor hack.
+
 ![mapmarkers](http://i.imgur.com/k9SVF.jpg)
 
 **PlayerMarkers** [[https://github.com/overviewer/Minecraft-Overviewer-Addons/tree/master/PlayerMarkers]] - A bukkit plugin and Overviewer javascript file to show in-game player positions live on the rendered Overviewer map. Multiworld compatible and supports either MapMarkers or PlayerMarkers bukkit plugins.
