@@ -24,4 +24,6 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 * [[mcmap.lselter.co.uk|https://mcmap.lselter.co.uk]]: Survival world & skybloack, private minecraft server. Rendered every 15 minutes. Still updating settings, currently rendered Overworld day with biomes and nether and end. Experimenting with chest, ender chest, and shulker box content. Config here: https://gist.github.com/Tirpitz93/74748e4e7e14c55bbfefcf014024d681 
 
-* [[mc.marc.tv|https://mc.marc.tv/iso]]: Survival world 1.14.4 with 5000x5000 blocks, private minecraft server. Rendered every 24 hours with a docker image on a Synology NAS. Currently rendered Overworld day, night and cave with custom sign makers and a railway layer. 
+* [[mc.marc.tv|https://mc.marc.tv/iso]]: Survival world 1.14.4 with 5000x5000 blocks, private minecraft server. Rendered every 24 hours with a docker image on a Synology NAS. Currently rendered Overworld day, night and cave with custom sign makers and a railway layer.
+
+* [[mc.asvadoa.eu|http://asvadia.eu]] Symeloxk#5852
