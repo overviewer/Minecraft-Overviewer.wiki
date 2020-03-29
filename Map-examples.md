@@ -26,4 +26,4 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 * [[mc.marc.tv|https://mc.marc.tv/iso]]: Survival world 1.14.4 with 5000x5000 blocks, private minecraft server. Rendered every 24 hours with a docker image on a Synology NAS. Currently rendered Overworld day, night and cave with custom sign makers and a railway layer.
 
-* [[mc.asvadoa.eu|http://asvadia.eu]] Symeloxk#5852
+* [[mc.asvadia.eu|http://asvadia.eu]] Symeloxk#5852
