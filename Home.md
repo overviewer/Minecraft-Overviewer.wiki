@@ -1,4 +1,3 @@
-===================
 Minecraft Overviewer Wiki
 ===================
 
