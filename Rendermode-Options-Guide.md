@@ -1,1 +1,1 @@
-See http://docs.overviewer.org/en/latest/options/#render-modes
+See http://docs.overviewer.org/en/latest/config/#rendering
