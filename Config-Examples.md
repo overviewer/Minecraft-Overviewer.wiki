@@ -17,10 +17,6 @@ Feel free to edit this page and put a link to your publicly available Minecraft-
 
     https://gist.github.com/davidjmerritt/e6e578d44d73e4e77f33
 
-- Another Configuration Example (basic)
-
-    https://github.com/bradgillap/minecraftrealm/blob/master/overviewer/config.py
-
 - Another basic configuration example
 
    https://github.com/jensz12/Overviewer/blob/master/render/config.py
