@@ -14,9 +14,9 @@ Along with the name change, some of the options have also changed. If Overviewer
 
 ## C Extension now Required
 
-While the C extension used to be optional, and simply fixed water grid lines, it is now *required*! We know that this is inconvenient to some, and we're providing Windows and Debian builds (32 and 64 bit). See the [[Installation]] page for more details.
+While the C extension used to be optional, and simply fixed water grid lines, it is now *required*! We know that this is inconvenient to some, and we're providing Windows and Debian builds (32 and 64 bit). See the [[Installation | http://docs.overviewer.org/en/latest/installing/]] page for more details.
 
-If you are interested in building the C extension your self, please see the [[Build-Instructions]] page.
+If you are interested in building the C extension your self, please see the [[Build-Instructions | http://docs.overviewer.org/en/latest/building/]] page.
 
 ## Rendermodes and Multi-layer Rendering
 
