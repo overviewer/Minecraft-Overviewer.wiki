@@ -1,11 +1,5 @@
 In March 2011, many contributors helped in developing what was called the "direct-to-tiles" or "dtt-c-render" branch. This branch is significantly faster than the old version of Overviewer, and has a few nice extra features. This guide is aimed at helping people who are already familiar with Overviewer get up to speed on the new changes.
 
-If you are a new to Minecraft Overviewer, please see the [[Quick Start Guide]] instead.
-
-(For a *much* more detailed list, with every commit, see [here][commits].)
-
- [commits]: https://github.com/overviewer/Minecraft-Overviewer/compare/4aa7ff...e5660b
-
 ## Using *overviewer.py*
 
 The first thing you may notice is that *gmap.py* (or *gmap.exe*) is now called *overviewer.py* (or, similarly, *overviewer.exe*). So if you used to run `./gmap.py [options ...]`, now you would run `./overviewer.py [options ...]`. The second thing you'll notice is how *fast* renders are now. For a 24,000 chunk world, renders were 10 times faster!
