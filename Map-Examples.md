@@ -26,4 +26,4 @@ _**Note:** Your map may be removed if the link becomes broken or your map is ina
 
 * [[mc.marc.tv|https://mc.marc.tv/iso]] : Survival world 1.14.4 with 5000x5000 blocks, private minecraft server. Rendered every 24 hours with a docker image on a Synology NAS. Currently rendered Overworld day, night and cave with custom sign makers and a railway layer.
 
-* [[Random-Host.tv | https://random-host.tv/games/minecraft/overviewer/]] : Creative world, day and night view, multiple POI layers, custom POI icons, map builder comments read from books on lecterns, screenshot thumbnails, modals for viewing screenshots, custom CSS (based on Bootstrap 4).
+* [[Random-Host.tv | https://random-host.tv/games/minecraft/overviewer/]] : Creative world, day and night view, multiple POI layers, custom POI icons, map builder comments read from books on lecterns, screenshot thumbnails, modals for viewing screenshots, modals for viewing player statistics, custom CSS (based on Bootstrap 4).
