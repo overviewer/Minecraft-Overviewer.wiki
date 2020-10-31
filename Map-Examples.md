@@ -29,3 +29,5 @@ _**Note:** Your map may be removed if the link becomes broken or your map is ina
 * [[Random-Host.tv | https://random-host.tv/games/minecraft/overviewer/]] : Creative world, day and night view, multiple POI layers, custom POI icons, map builder comments read from books on lecterns, screenshot thumbnails, modals for viewing screenshots, modals for viewing player statistics, custom CSS (based on Bootstrap 4).
 
 * [[OldPC Minecraft Server | https://mrcyjanek.net/mc/map/ ]] : Survival world where a few people play, day and night view, historical map also available to download in compressed tar archive.
+
+*[[melkor.tf server|http://melkor.tf/mcmap/]] : Survival world for a bunch of friends; only overworld & end.
