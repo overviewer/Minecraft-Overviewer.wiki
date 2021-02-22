@@ -14,8 +14,6 @@ _**Note:** Your map may be removed if the link becomes broken or your map is ina
 
 * [[MineZ Map|http://minezmap.com/]] : A highly customized Overviewer-rendered map of the popular MineZ server.  Searchable location markers, loot chest locations, MineZ wiki integration, Rei's minimap waypoint list exporter, and more.
 
-* [[OB Minecraft Server Maps|https://ob-mc.net/maps]] : Generated twice daily for all servers. Maps show real-time player makers using a small piece of JavaScript and a home grown plugin to output player world and coordinates.
-
 * [[Brauhaus der Hoffnung|http://map.minecraft.name]] : One of the oldest German creative servers. This livemap has markers and a user list.
 
 *  [[MC-GTM - GTA In Minecraft | https://grandtheftmc.net/map]] : The largest GTA server offering a variety of guns, cars, houses, and much more.
