@@ -32,6 +32,8 @@ _**Note:** Your map may be removed if the link becomes broken or your map is ina
 
 * [[Redstoner|https://maps.redstoner.com]] : Full renders of Redstoner’s creative and survival multiplayer worlds.
 
+* [[Hansonauten server|https://map.vaduzz.de/]] : Survival Mode 1.18 Version on Kubernetes, rendered every 12h via cronjob
+
 * [[Brods|http://rerre.net/brods]] : Super HiRes Dynmap of "Server dos brods" survival multiplayer world.
 
 * [[gmgame|http://map.gmgame.ru]] : Survival multiplayer world.
