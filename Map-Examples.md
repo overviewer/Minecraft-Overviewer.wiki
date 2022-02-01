@@ -16,6 +16,8 @@ _**Note:** Your map may be removed if the link becomes broken or your map is ina
 
 * [[Brauhaus der Hoffnung|http://map.minecraft.name]] : One of the oldest German creative servers. This livemap has markers and a user list.
 
+* [[Minebench.de|https://www.minebench.de/map/]] : One of the original German survival freebuild/citybuild servers. Map includes markers, player locationas and user list as well as multiple map angles on certain worlds.
+
 *  [[MC-GTM - GTA In Minecraft | https://grandtheftmc.net/map]] : The largest GTA server offering a variety of guns, cars, houses, and much more.
 
 * [[MinecraftOnline | http://minecraftonline.com/map/]] : Awesome, huge map ~1,000,000 chunks, day and night mode with biomes and full lighting.  Continuous incremental updates on quad i5, world directory on ramdrive, tile output on twin SSD drives in RAID-1.  Map occupies ~43GB, cache around 200GB. Map icons are linked to player maintained wiki pages with information and history about the builds.
