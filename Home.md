@@ -5,7 +5,7 @@ Documentation site is up at http://docs.overviewer.org!
 
 Doc sources are available in the docs/ subdirectory of the repository. Contribute to the docs by forking our repository and submitting a pull request.
 
-Join us on irc.freenode.net in [[#overviewer|http://webchat.freenode.net?channels=overviewer]]!
+Join us on [irc.libera.chat](ircs://irc.libera.chat:6697) [[#overviewer|https://web.libera.chat/?channels=#overviewer]]!
 
 [[Map Examples]] - Post links to your rendered maps here!
 
