@@ -39,5 +39,3 @@ _**Note:** Your map may be removed if the link becomes broken or your map is ina
 * [[Brods|http://rerre.net/brods]] : Super HiRes Dynmap of "Server dos brods" survival multiplayer world.
 
 * [[gmgame|http://map.gmgame.ru]] : Survival multiplayer world.
-
-* [[Minescape|https://map.minescape.net/]] : Runescape in Minecraft MMORPG with constantly updating map, monsters, POI and more.
