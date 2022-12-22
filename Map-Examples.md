@@ -2,9 +2,6 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 _**Note:** Your map may be removed if the link becomes broken or your map is inaccessible._
 
-## Official Overviewer Example Map (ExMaple)
-[[http://overviewer.org/example/]] : regenerated every night from the latest Overviewer code and on-demand at developer's request; always uses every rendermode, no mods, no changes, just vanilla Overviewer
-
 ## Official Overviewer World of Warcraft Map
 [[http://overviewer.org/wow/]] : This was the World Of Warcraft project lead by RamsesA and the Cursecraft team. We host the wow map with a slightly customized version of Overviewer, but its roughly 26gigs in size and we had to make some changes to support the massive height variations in this map.
 
@@ -28,14 +25,8 @@ _**Note:** Your map may be removed if the link becomes broken or your map is ina
 
 * [[Random-Host.tv | https://random-host.tv/games/minecraft/overviewer/]] : Creative world, day and night view, multiple POI layers, custom POI icons, map builder comments read from books on lecterns, screenshot thumbnails, modals for viewing screenshots, modals for viewing player statistics, custom CSS (based on Bootstrap 4).
 
-* [[OldPC Minecraft Server | https://mrcyjanek.net/mc/map/ ]] : Survival world where a few people play, day and night view, historical map also available to download in compressed tar archive.
-
 * [[melkor.tf server|http://melkor.tf/mcmap/]] : Survival world for a bunch of friends; only overworld & end.
 
 * [[Redstoner|https://maps.redstoner.com]] : Full renders of Redstoner’s creative and survival multiplayer worlds.
-
-* [[Hansonauten server|https://map.vaduzz.de/]] : Survival Mode 1.18 Version on Kubernetes, rendered every 12h via cronjob
-
-* [[Brods|http://rerre.net/brods]] : Super HiRes Dynmap of "Server dos brods" survival multiplayer world.
 
 * [[gmgame|http://map.gmgame.ru]] : Survival multiplayer world.
