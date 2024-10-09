@@ -9,23 +9,13 @@ _**Note:** Your map may be removed if the link becomes broken or your map is ina
 
 * [[Wynncraft|https://map.wynncraft.com/]] : A custom made MMORPG server with a highly customized map which dynamically adds icons from quest files and allows players to see themselves in game (detected by IP).
 
-* [[MineZ Map|http://minezmap.com/]] : A highly customized Overviewer-rendered map of the popular MineZ server.  Searchable location markers, loot chest locations, MineZ wiki integration, Rei's minimap waypoint list exporter, and more.
-
 * [[Brauhaus der Hoffnung|http://map.minecraft.name]] : One of the oldest German creative servers. This livemap has markers and a user list.
 
 * [[Minebench.de|https://www.minebench.de/map/]] : One of the original German survival freebuild/citybuild servers. Map is always using the latest version and includes markers, player locations and user list as well as multiple map angles on certain worlds.
 
-*  [[MC-GTM - GTA In Minecraft | https://grandtheftmc.net/map]] : The largest GTA server offering a variety of guns, cars, houses, and much more.
-
 * [[MinecraftOnline | http://minecraftonline.com/map/]] : Awesome, huge map ~1,000,000 chunks, day and night mode with biomes and full lighting.  Continuous incremental updates on quad i5, world directory on ramdrive, tile output on twin SSD drives in RAID-1.  Map occupies ~43GB, cache around 200GB. Map icons are linked to player maintained wiki pages with information and history about the builds.
 
-* [[mcmap.lselter.co.uk|https://mcmap.lselter.co.uk]] : Survival world & skybloack, private minecraft server. Rendered every 15 minutes. Still updating settings, currently rendered Overworld day with biomes and nether and end. Experimenting with chest, ender chest, and shulker box content. Config [[ here | https://gist.github.com/Tirpitz93/74748e4e7e14c55bbfefcf014024d681]]. 
-
-* [[mc.marc.tv|https://mc.marc.tv/iso]] : Survival world 1.14.4 with 5000x5000 blocks, private minecraft server. Rendered every 24 hours with a docker image on a Synology NAS. Currently rendered Overworld day, night and cave with custom sign makers and a railway layer.
-
 * [[Random-Host.tv | https://random-host.tv/games/minecraft/overviewer/]] : Creative world, day and night view, multiple POI layers, custom POI icons, map builder comments read from books on lecterns, screenshot thumbnails, modals for viewing screenshots, modals for viewing player statistics, custom CSS (based on Bootstrap 4).
-
-* [[melkor.tf server|http://melkor.tf/mcmap/]] : Survival world for a bunch of friends; only overworld & end.
 
 * [[Redstoner|https://maps.redstoner.com]] : Full renders of Redstoner’s creative and survival multiplayer worlds.
 
