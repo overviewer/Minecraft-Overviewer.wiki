@@ -11,8 +11,6 @@ Join us on [irc.libera.chat](ircs://irc.libera.chat:6697) [[#overviewer|https://
 
 [[Config Examples]] - Got a configuration file that is a bit more involved than normal?  Post a link here for others to learn from.
 
-[[Services that use Overviewer]] - Run a service that uses Overviewer? Post a link in here! (For-profit included)
-
 [[Available Modifications]] - Addons, mods and scripts that can enhance the power of Overviewer's output.
 
 [[TODO List]] - Things that we have decided we want to do but haven't done yet
